@@ -9,4 +9,4 @@ Reference
 
 "http://macfeteria.com/tag/swift-programming/":http://macfeteria.com/tag/swift-programming/
 "https://www.youtube.com/user/macfeteria/videos":https://www.youtube.com/user/macfeteria/videos
-"https://www.youtube.com/playlist?list=PLjPfp4Ph3gBobDw8xLsQXlH9UQhobr_h-":https://www.youtube.com/playlist?list=PLjPfp4Ph3gBobDw8xLsQXlH9UQhobr_h-
+"http://bit.ly/1nerK3Z":http://bit.ly/1nerK3Z
