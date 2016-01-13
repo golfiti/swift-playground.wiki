@@ -1,5 +1,4 @@
-
- 
+What next Swift  
 "https://github.com/apple/swift-evolution":https://github.com/apple/swift-evolution
 
 
